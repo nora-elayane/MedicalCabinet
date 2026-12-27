@@ -1,6 +1,7 @@
 # Medical Cabinet
 
 A desktop application to manage the patients of a medical office, built with **Java Swing**, **JDBC** and **MySQL** in an **MVC** architecture.
+![Patient list](screenshots/list.png)
 
 ## Why this project
 
